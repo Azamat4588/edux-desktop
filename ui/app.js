@@ -4,7 +4,7 @@
 (function () {
     const STR = {
         uz: {
-            panel_title: 'Testlar, to\'lovlar, davomat va jurnal — bitta oynada.',
+            panel_title: 'Testlar, to\'lovlar, davomat va jurnal bitta oynada.',
             m_debt: 'o\'quvchining qarzi bor',
             m_debt_hint: 'Ota-onaga eslatma ketdi',
             m_tests: 'test natijasi ota-onaga yuborildi',
@@ -37,7 +37,7 @@
             st_not_edux: 'EduX topilmadi',
             st_unknown: 'Tekshirib bo\'lmaydi',
             err_offline_title: 'Internet aloqasi yo\'q',
-            err_offline: 'Kompyuter internetga ulanmagan. Wi-Fi yoki kabelni tekshiring — aloqa tiklanishi bilan EduX o\'zi ochiladi.',
+            err_offline: 'Kompyuter internetga ulanmagan. Wi-Fi yoki kabelni tekshiring. Aloqa tiklanishi bilan EduX o\'zi ochiladi.',
             err_unreachable_title: 'Server bilan aloqa yo\'q',
             err_unreachable: 'EduX serveri hozir javob bermayapti. Internetni tekshiring yoki birozdan keyin qayta urinib ko\'ring.',
             err_not_edux_title: 'Bu manzilda EduX topilmadi',
@@ -54,7 +54,7 @@
         },
         // 1.5.0 — o'zbekcha kirill (Ўзбекча): o'zbekcha matndan veb qoidalari bilan o'girilgan (backend resources/js/i18n/script.js), qo'lda tekshirilgan.
         oz: {
-            panel_title: 'Тестлар, тўловлар, давомат ва журнал — битта ойнада.',
+            panel_title: 'Тестлар, тўловлар, давомат ва журнал битта ойнада.',
             m_debt: 'ўқувчининг қарзи бор',
             m_debt_hint: 'Ота-онага эслатма кетди',
             m_tests: 'тест натижаси ота-онага юборилди',
@@ -87,7 +87,7 @@
             st_not_edux: 'EduX топилмади',
             st_unknown: 'Текшириб бўлмайди',
             err_offline_title: 'Интернет алоқаси йўқ',
-            err_offline: 'Компьютер интернетга уланмаган. Wi-Fi ёки кабелни текширинг — алоқа тикланиши билан EduX ўзи очилади.',
+            err_offline: 'Компьютер интернетга уланмаган. Wi-Fi ёки кабелни текширинг. Алоқа тикланиши билан EduX ўзи очилади.',
             err_unreachable_title: 'Сервер билан алоқа йўқ',
             err_unreachable: 'EduX сервери ҳозир жавоб бермаяпти. Интернетни текширинг ёки бироздан кейин қайта уриниб кўринг.',
             err_not_edux_title: 'Бу манзилда EduX топилмади',
@@ -104,7 +104,7 @@
         },
         // 1.5.0 — yangi lotin (Özbekça): o'zbekcha matndan veb qoidalari bilan o'girilgan (backend resources/js/i18n/script.js), qo'lda tekshirilgan.
         yl: {
-            panel_title: 'Testlar, tölovlar, davomat va jurnal — bitta oynada.',
+            panel_title: 'Testlar, tölovlar, davomat va jurnal bitta oynada.',
             m_debt: 'öquvçining qarzi bor',
             m_debt_hint: 'Ota-onaga eslatma ketdi',
             m_tests: 'test natijasi ota-onaga yuborildi',
@@ -137,7 +137,7 @@
             st_not_edux: 'EduX topilmadi',
             st_unknown: 'Tekşirib bölmaydi',
             err_offline_title: 'Internet aloqasi yöq',
-            err_offline: 'Kompyuter internetga ulanmagan. Wi-Fi yoki kabelni tekşiring — aloqa tiklanişi bilan EduX özi oçiladi.',
+            err_offline: 'Kompyuter internetga ulanmagan. Wi-Fi yoki kabelni tekşiring. Aloqa tiklanişi bilan EduX özi oçiladi.',
             err_unreachable_title: 'Server bilan aloqa yöq',
             err_unreachable: 'EduX serveri hozir javob bermayapti. Internetni tekşiring yoki birozdan keyin qayta urinib köring.',
             err_not_edux_title: 'Bu manzilda EduX topilmadi',
@@ -153,7 +153,7 @@
             help_desktop: 'Kompyuter ilovasi',
         },
         ru: {
-            panel_title: 'Тесты, оплаты, посещаемость и журнал — в одном окне.',
+            panel_title: 'Тесты, оплаты, посещаемость и журнал в одном окне.',
             m_debt: 'учеников с долгом',
             m_debt_hint: 'Родителям отправлено напоминание',
             m_tests: 'результат теста отправлен родителю',
@@ -186,7 +186,7 @@
             st_not_edux: 'EduX не найден',
             st_unknown: 'Не проверить',
             err_offline_title: 'Нет подключения к интернету',
-            err_offline: 'Компьютер не подключён к интернету. Проверьте Wi-Fi или кабель — EduX откроется сам, как только связь появится.',
+            err_offline: 'Компьютер не подключён к интернету. Проверьте Wi-Fi или кабель. EduX откроется сам, как только связь появится.',
             err_unreachable_title: 'Нет связи с сервером',
             err_unreachable: 'Сервер EduX сейчас не отвечает. Проверьте интернет или повторите попытку чуть позже.',
             err_not_edux_title: 'По этому адресу EduX не найден',
@@ -202,7 +202,7 @@
             help_desktop: 'Приложение для компьютера',
         },
         en: {
-            panel_title: 'Tests, payments, attendance and journal — in one window.',
+            panel_title: 'Tests, payments, attendance and journal in one window.',
             m_debt: 'students owe money',
             m_debt_hint: 'Parents have been reminded',
             m_tests: 'test result sent to the parent',
@@ -235,7 +235,7 @@
             st_not_edux: 'EduX not found',
             st_unknown: 'Cannot check',
             err_offline_title: 'No internet connection',
-            err_offline: 'This computer is not connected to the internet. Check Wi-Fi or the cable — EduX will open by itself once the connection is back.',
+            err_offline: 'This computer is not connected to the internet. Check Wi-Fi or the cable. EduX will open by itself once the connection is back.',
             err_unreachable_title: 'Cannot reach the server',
             err_unreachable: 'The EduX server is not responding right now. Check the internet or try again a little later.',
             err_not_edux_title: 'EduX was not found at this address',
